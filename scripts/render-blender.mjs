@@ -23,7 +23,7 @@ import { ffmpeg, getFalas, mixAudio, mux, openPage, opcoes, root, startServer } 
 import { CENA_JSON, exportarCena } from './exportar-cena.mjs';
 
 /** A história deste ramo: dá o nome às pastas e ao vídeo. */
-const TEMA = 'blender';
+const TEMA = 'parque';
 
 const MAC = '/Applications/Blender.app/Contents/MacOS/Blender';
 const BLENDER = process.env.BLENDER ?? (existsSync(MAC) ? MAC : 'blender');
