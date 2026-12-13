@@ -52,3 +52,15 @@ Regras do roteiro:
   recebe-os já calculados num JSON.
 - Ids internos dos lugares: `lugar1` … `lugar6` (`src/config.ts`). Nome e cor vêm sempre da configuração.
 - Comentários e nomes em português, como no resto do código.
+
+## Esta história: viagem aos confins do universo
+
+- Uma nave atravessa o espaço; cada entrega acende uma estrela na cor do seu grupo e a velocidade segue as entregas
+  do mês. Lugares: 1 planeta-armazém (janeiro), 2 nebulosa e naves pequenas (fevereiro a maio), 3 planeta dos anéis e
+  troca do motor (setembro e outubro), 4 estação-observatório (março) e módulos (outubro), 5 balizas (abril),
+  6 portal estelar (de junho a dezembro; no fecho a nave atravessa-o).
+- O que se vê em cada mês, com os segundos: README, "Esta história". As falas de cada mês devem casar com isso.
+- Não usa marcas de narração (`marca`): os acontecimentos têm tempos fixos dentro de cada cena, que esticam com a
+  duração dela (`DESENHO`, em `blender/construir.py`).
+- O código do cenário está em `blender/espaco/` (planos de câmara em `camara.py`). Teste com fotogramas soltos
+  (`npm run blender:fotogramas -- <frames> --escala 40 --amostras 8`), nunca com o render completo.
