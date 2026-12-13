@@ -52,8 +52,8 @@ são a chave, o resumo, o tipo, a data de resolução, o projeto, o responsável
 ### 3. Configurar
 
 Tudo o que é da sua equipa está em [`retro.config.ts`](retro.config.ts): o ano, o nome da equipa, a voz, os créditos
-e os **grupos**. Cada história tem seis **lugares** (na cidade: armazém, torre, central, data center, mercado e a obra
-nova); cada grupo vive num lugar e tem um nome e uma cor. As regras dizem que issues vão para cada grupo: por projeto,
+e os **grupos**. Cada história tem seis **lugares** (na colónia em Marte: armazém, estufas, reator, observatório, torre
+de comunicações e a cúpula nova); cada grupo vive num lugar e tem um nome e uma cor. As regras dizem que issues vão para cada grupo: por projeto,
 por épico (chave ou nome), por etiqueta, por componente ou por palavras no título.
 
 ```ts
@@ -62,7 +62,7 @@ por épico (chave ou nome), por etiqueta, por componente ou por palavras no tít
 ```
 
 O lugar 6 é especial em todas as histórias: é uma obra que se constrói de raiz a partir de junho (na cidade, um bairro
-novo; no parque, a roda gigante; no espaço, um portal estelar). Fica bem a um projeto que nasceu durante o ano.
+novo; no parque, a roda gigante; em Marte, uma cúpula). Fica bem a um projeto que nasceu durante o ano.
 
 Depois, aponte `dados` para o seu CSV e corra:
 
@@ -116,13 +116,17 @@ da ElevenLabs a não escorregarem para o sotaque do Brasil.
 
 ### 6. Render
 
+Esta história é renderizada no Blender (EEVEE); os cartões, legendas e créditos saem da página, por cima.
+Precisa do Blender 5 (testado no 5.3) em `/Applications/Blender.app`, ou do caminho na variável `BLENDER`.
+
 ```bash
-npm run render                                # cidade three.js → out/retro.mp4
-npm run render -- --from 900 --to 1500 --step 2   # rascunho de um trecho
-npm run still -- 300,2400,6000                # fotogramas soltos → out/stills/
+npm run blender:assets                       # uma vez: os céus do Poly Haven (CC0) → blender/assets/
+npm run blender:fotogramas -- 1790,3776      # fotogramas soltos → out/blender/testes/ (rápido)
+npm run blender:rascunho -- --cena m07       # rascunho de um mês, a meia resolução
+npm run blender                              # vídeo completo → out/retro-marte.mp4 (horas; retomável)
 ```
 
-Nas histórias em Blender o render é `npm run blender` (ver o README do ramo).
+Mais opções e quanto tempo demora em [Esta história](#esta-história-a-colónia-em-marte).
 
 ## Como funciona
 
@@ -132,7 +136,9 @@ Tudo é função do número do frame (30 fps, 1920×1080):
 2. `src/timeline.ts` converte as durações do roteiro em frames; `src/data.ts` agenda cada entrega dentro da cena do seu mês.
 3. `src/narracao.ts` põe cada legenda por cima da sua voz e agenda o som para o render.
 4. A página (React + three.js) desenha o cenário e, por cima, a camada de texto (`src/overlay/`): mês, contador,
-   destaques, legendas, cartões, barra do ano e créditos.
+   destaques, legendas, cartões, barra do ano e créditos. Nesta história o cenário sai do Blender: `npm run cena`
+   grava `out/blender/cena.json`, `blender/construir.py` monta a colónia, o Blender renderiza os frames e a página
+   só desenha o texto, com fundo transparente.
 5. O render abre a página no Puppeteer, captura frame a frame e o ffmpeg junta a imagem, a música e a narração
    (a música baixa ~10 dB enquanto a voz fala e desvanece no fim).
 
@@ -144,25 +150,94 @@ Tudo é função do número do frame (30 fps, 1920×1080):
 | `scripts/resumo.mjs`, `scripts/roteiro-rascunho.mjs` | Resumo do ano e primeiro roteiro |
 | `scripts/narracao.mjs` | Narração (say, ElevenLabs, Higgsfield) |
 | `scripts/render.mjs`, `scripts/video-comum.mjs` | Render e mistura do som |
-| `src/city/` | A cidade three.js: planta (`layout.ts`), edifícios (`Landmarks.tsx`), andares (`Floors.tsx`), estações (`look.ts`), câmara (`camera.ts`), eventos do ano (`eventos.ts`) |
+| `src/city/` | A cidade three.js, que `npm run dev` mostra por trás do texto (o vídeo desta história usa o Blender): planta (`layout.ts`), edifícios (`Landmarks.tsx`), andares (`Floors.tsx`), estações (`look.ts`), câmara (`camera.ts`), eventos do ano (`eventos.ts`) |
 | `src/overlay/` | A camada de texto |
+| `src/blender/exportar.ts`, `scripts/exportar-cena.mjs` | `npm run cena`: o que o Blender recebe (`out/blender/cena.json`): cenas, entregas com o frame em que o contador as conta, lugares com nome e cor |
+| `scripts/render-blender.mjs` | Monta a cena no Blender, renderiza, junta a camada de texto e o som |
+| `blender/construir.py` | Monta a colónia a partir do `cena.json` e grava `out/blender/retro.blend` |
+| `blender/marte/layout.py` | Planta da colónia: cada edifício, os lotes de cada lugar, trilhos e circuitos; onde pousa cada módulo (`distribuir`) e os anéis de painéis da cúpula |
+| `blender/marte/ceu.py` | Céu de cada mês em tons de Marte (pôr do sol azul em setembro, tempestade em novembro, noites estreladas), a Terra a crescer, Fobos e Deimos |
+| `blender/marte/terreno.py` | Fundo da cratera, borda, planalto e o planeta por baixo; trilhos, pedras, painéis solares, holofotes |
+| `blender/marte/base.py` | Nave da equipa, quartos, armazém e pista (lugar 1), estufas e oficina (lugar 2), reator (lugar 3), observatório (lugar 4), torre e antena (lugar 5) |
+| `blender/marte/cupula.py` | A cúpula do lugar 6 (chão, letreiro, estrutura, gomos), bancas e painéis luminosos, dados dos lugares, placar do ano, Natal |
+| `blender/marte/modulos.py` | Um módulo por entrega na zona do seu lugar; as do lugar 6 são painéis da cúpula |
+| `blender/marte/vida.py` | Tripulação, astronautas, rovers, naves de carga, robôs |
+| `blender/marte/eventos.py` | Pó da aterragem, remoinhos, tempestade, drones do fecho, luzes da noite |
+| `blender/marte/camara.py` | Planos de câmara de cada cena e as durações para que foram desenhados (`DESENHO`) |
+| `blender/marte/efeitos.py` | Animações pequenas (surgir, crescer, oscilar), letreiros com o nome do grupo, luzes que seguem a noite |
+| `blender/comum/base.py` | Contexto da construção (cenas, lugares, entregas, `F(cena, s)` que estica os tempos) e definições do render |
+| `blender/comum/geo.py`, `mover.py`, `gente.py` | Malhas procedimentais e materiais; trajetos, circuitos e visibilidade; pessoas simples |
+| `blender/comum/ceu.py`, `camara.py` | Céu real (HDRI) por cena e composição; câmara por planos, com cortes |
+| `blender/comum/entregas.py` | Geometry nodes: uma peça por entrega que desce e pousa no seu frame |
+| `blender/rc/util.py`, `mundo.py` | Utilitários do Blender (materiais, animação, texto) e o mundo com os céus |
 
-## Esta história: a cidade
+## Esta história: a colónia em Marte
 
-Cada entrega é um andar que cai do céu no bairro do seu grupo, no frame em que o contador a conta. A cidade passa pelas
-estações do ano (neve em janeiro, flores na primavera, folhas no outono, noite em dezembro).
+A nave da equipa pousa numa cratera vazia de Marte e, ao longo do ano, a cratera enche-se de edifícios, módulos,
+rovers, robôs e astronautas. Cada entrega é um módulo que desce, pousa e acende a faixa de luz na cor do seu grupo,
+à volta do edifício do seu lugar, no frame em que o contador a conta. As entregas do lugar 6 são painéis hexagonais
+que se encaixam, um a um, na cúpula que se constrói na borda da cratera a partir de junho. Tudo é procedimental
+(sem modelos 3D); do Poly Haven só vêm os céus.
 
-| Lugar | Na cidade |
+| Lugar | Na colónia | Fica bem a |
+| --- | --- | --- |
+| 1 | Armazém com o nome do grupo na fachada e a pista das naves de carga (pousa uma por mês) | logística, operações, encomendas |
+| 2 | Estufas com robôs e, a partir de maio, a oficina dos robôs com o nome do grupo | IA, automação, um produto que cresce |
+| 3 | Reator, o coração da colónia | ERP, sistema central, faturação |
+| 4 | Observatório com ecrãs de gráficos | infraestrutura, observabilidade, dados |
+| 5 | Torre de comunicações e, em abril, uma antena grande | integrações, APIs, parceiros |
+| 6 | A cúpula na borda norte da cratera: obra nova a partir de junho, com letreiro com o nome do grupo e um painel por entrega | um projeto que nasceu durante o ano |
+
+- Os módulos crescem à volta do edifício do seu lugar; quando o lote enche, continuam pelo chão livre mais perto,
+  sem nunca se sobreporem (cabem cerca de 2000). Com mais de 161 entregas no lugar 6, a cúpula ganha mais anéis de
+  painéis, mais pequenos.
+- As entregas do lugar 6 anteriores a junho encaixam-se na cúpula logo que a estrutura fica de pé.
+- Um lugar sem grupo fica com o edifício (a colónia precisa dele), sem letreiro e sem módulos.
+- Os letreiros usam o nome curto do grupo (`curto` em `retro.config.ts`), em maiúsculas; os nomes compridos encolhem.
+
+### O que se vê em cada mês
+
+Para casar as falas com a imagem. Os tempos esticam com as durações do roteiro (a coreografia foi desenhada para as
+durações de `DESENHO` em `blender/marte/camara.py`).
+
+| Cena | O que acontece |
 | --- | --- |
-| 1 | Armazém, com camiões que circulam (mais camiões com mais entregas) |
-| 2 | Torre ao centro da cidade |
-| 3 | Central com chaminés e o nome do grupo na fachada |
-| 4 | Data center com luzes a piscar |
-| 5 | Mercado com um painel de campanhas |
-| 6 | A obra nova a norte: vedação e grua em junho, portão com o nome do grupo em julho, uma bandeira por épico em setembro, inauguração com holofotes em novembro |
+| Abertura | Madrugada: a nave desce do céu e pousa numa nuvem de pó; nasce o sol; a rampa baixa e seis astronautas descem; aparece o módulo dos quartos |
+| Janeiro | A base monta-se: painéis solares, observatório, estufa, reator e torre; o armazém (lugar 1) e a pista; pousa a primeira nave de carga; o primeiro rover carregado sai do armazém |
+| Fevereiro | À frente da estufa, um robô divide-se em seis; um cabo de dados liga o armazém (lugar 1) ao reator (lugar 3), com pulsos de luz nas cores dos dois |
+| Março | O observatório abre a cúpula, o telescópio sobe e acendem-se três ecrãs de gráficos; caixas por lote à porta do armazém; a segunda estufa |
+| Abril | As estufas; ao pé da torre aparece a antena grande, que vira o prato para a Terra e se liga num feixe de luz que atravessa o céu |
+| Maio | A oficina do lugar 2 abre e os robôs saem pela passadeira; a nave de carga do mês levanta voo; a colónia vista de trás dos quartos |
+| Junho | A obra do lugar 6: o chão da cúpula e o letreiro; a estrutura sobe; os rovers da obra começam a ir e vir e os primeiros painéis encaixam-se |
+| Julho | Ao pôr do sol, a cúpula enche-se de painéis; a colónia vista do alto; cai a noite e a cúpula acende-se por dentro |
+| Agosto | À noite: bancas dentro da cúpula e painéis luminosos a flutuar à volta |
+| Setembro | Pôr do sol azul; os sete gomos da cúpula acendem-se um a um; pulsos de luz de cada lugar com grupo chegam à cúpula |
+| Outubro | Troca do núcleo do reator: a grua tira o velho e uma nave de carga baixa o novo, sem a luz se apagar; um anel de sete silos ao lado do armazém; a cúpula cada vez mais cheia |
+| Novembro | Tempestade de poeira; os gomos ganham as cores dos grupos; a tempestade passa pela nave e pelas estufas; a colónia cheia, vista do alto |
+| Dezembro | À noite: o placar do ano (o ano e uma barra por mês, da altura das entregas desse mês); a árvore de Natal à frente da cúpula, com a tripulação à volta |
+| Fecho | A colónia à noite; drones sobem e desenham o ano seguinte por cima da cúpula; a câmara sobe |
 
-Em dezembro aparece uma árvore de Natal. Na cidade, a câmara de cada cena pode ser escrita no roteiro (`cam`); sem ela,
-cada mês orbita o bairro com mais entregas desse mês.
+Ao longo do ano: mais astronautas todos os meses, rovers nos circuitos, uma nave de carga por mês, remoinhos de poeira
+ao longe e a Terra, um ponto azul no céu, a crescer até dezembro. A história não usa marcas de narração (`marca`).
+
+### Blender
+
+```bash
+npm run blender:assets                                    # uma vez: os céus do Poly Haven (CC0) → blender/assets/
+npm run blender:construir -- --rascunho                   # só monta out/blender/retro.blend
+npm run blender:fotogramas -- 1790,3776,6381 --escala 40 --amostras 8   # fotogramas soltos → out/blender/testes/
+npm run blender:rascunho -- --cena m07                    # um mês, a meia resolução → out/rascunho-marte-m07.mp4
+npm run blender:rascunho -- --escala 40 --amostras 8      # o vídeo todo, em rascunho
+npm run blender                                           # vídeo completo, 1080p → out/retro-marte.mp4
+```
+
+Os frames de cada cena estão em `out/blender/cena.json` (`cenas[].inicio` e `fim`), depois de `npm run cena`.
+Esta história não usa árvores: `npm run blender:vegetacao` não é preciso.
+
+Quanto demora (num M1 Pro): montar a cena, uns 5 s; o rascunho, ~0,5 s por frame a 40 % com 8 amostras
+(o vídeo de 4,5 min tem 8100 frames: pouco mais de uma hora) e 1 a 2 s por frame a 50 % com 16; o render final,
+1080p, entre 3 e 5 s por frame (7 a 11 horas). O render final é retomável: os frames ficam em
+`out/blender/frames-marte` e nunca são reescritos (para refazer, apague a pasta).
 
 ## Música
 

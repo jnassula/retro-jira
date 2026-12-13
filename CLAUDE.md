@@ -39,6 +39,16 @@ Regras do roteiro:
   da história pede.
 - Depois de escrever: `npm run typecheck` e veja com `npm run dev`.
 
+## Esta história: a colónia em Marte
+
+- Lugares: 1 armazém e pista das naves de carga, 2 estufas e oficina dos robôs, 3 reator, 4 observatório,
+  5 torre de comunicações, 6 a cúpula que se constrói a partir de junho (cada entrega do lugar 6 é um painel dela).
+  Cada entrega dos lugares 1 a 5 é um módulo que pousa à volta do edifício do seu lugar.
+- O que acontece em cada mês: README, secção "Esta história: a colónia em Marte" → "O que se vê em cada mês".
+- Não usa marcas de narração (`marca`).
+- Código da cena em `blender/marte/` (planos de câmara e durações de desenho em `camara.py`); fotogramas para
+  verificar: `npm run blender:fotogramas -- <frames> --escala 40 --amostras 8`.
+
 ## Narração e render
 
 - `npm run narracao` gera só as falas novas ou alteradas. Com ElevenLabs precisa de `ELEVENLABS_API_KEY`.
