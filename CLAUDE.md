@@ -52,3 +52,18 @@ Regras do roteiro:
   recebe-os já calculados num JSON.
 - Ids internos dos lugares: `lugar1` … `lugar6` (`src/config.ts`). Nome e cor vêm sempre da configuração.
 - Comentários e nomes em português, como no resto do código.
+
+## Esta história
+
+O porto da equipa, renderizado no Blender. Cada entrega é um contentor que uma grua pousa no pátio do seu lugar.
+Lugares: 1 armazém e pátio, 2 doca automática (robôs; oficina em maio), 3 grua principal (trocada em outubro),
+4 torre de controlo (março), 5 torre de rádio e tapete rolante (abril), 6 o terminal novo (obra em junho, regata em
+julho, pórtico em agosto, painel de partidas em setembro, noite de chuva em novembro, Natal e festa em dezembro).
+O que se vê em cada cena está em "O que se vê em cada mês", no README.
+
+- Os tempos da coreografia estão em segundos de desenho (`DESENHO` em `blender/porto/layout.py`) e esticam com as
+  durações do roteiro (`ctx.F(cena, s)`). Se mudar muito uma duração, confira os planos com
+  `npm run blender:fotogramas -- <frames> --escala 30 --amostras 8` (os frames de cada cena estão em
+  `out/blender/cena.json`).
+- A câmara é a de `blender/porto/camara.py`; esta história ignora o `cam` do roteiro.
+- Esta história não usa marcas de narração (`marca`).
