@@ -1,0 +1,59 @@
+{
+  "_fonte": "Poly Haven (polyhaven.com), todos CC0. Descarregados para blender/assets/ por `npm run blender:assets`.",
+  "ceus": {
+    "_resolucao": "4k",
+    "lista": [
+      "qwantani_dusk_2_puresky",
+      "kloofendal_28d_misty_puresky",
+      "qwantani_morning_puresky",
+      "qwantani_mid_morning_puresky",
+      "qwantani_noon_puresky",
+      "kloofendal_38d_partly_cloudy_puresky",
+      "kloofendal_48d_partly_cloudy_puresky",
+      "qwantani_afternoon_puresky",
+      "qwantani_late_afternoon_puresky",
+      "qwantani_sunset_puresky",
+      "qwantani_night_puresky"
+    ]
+  },
+  "texturas": {
+    "_resolucao": "2k",
+    "lista": [
+      "aerial_grass_rock",
+      "leafy_grass",
+      "aerial_asphalt_01",
+      "square_concrete_pavers",
+      "herringbone_pavement",
+      "red_brick",
+      "white_plaster_02",
+      "precast_concrete_wall",
+      "rectangular_facade_tiles",
+      "concrete_panels",
+      "tarred_gravel",
+      "corrugated_iron_02",
+      "gravel_floor",
+      "snow_02"
+    ]
+  },
+  "modelos": {
+    "_resolucao": "1k",
+    "lista": [
+      "island_tree_01",
+      "island_tree_02",
+      "island_tree_03",
+      "jacaranda_tree",
+      "tree_small_02",
+      "fir_tree_01",
+      "pine_tree_01",
+      "shrub_01",
+      "shrub_02",
+      "shrub_03",
+      "street_lamp_01",
+      "cardboard_box_01",
+      "potted_plant_01",
+      "fire_hydrant",
+      "modular_street_seating",
+      "concrete_road_barrier"
+    ]
+  }
+}

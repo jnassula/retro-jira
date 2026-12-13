@@ -14,7 +14,14 @@
     "narracao": "node scripts/narracao.mjs",
     "still": "node scripts/render.mjs --still",
     "render": "node scripts/render.mjs",
-    "audio": "node scripts/render.mjs --audio"
+    "audio": "node scripts/render.mjs --audio",
+    "cena": "node scripts/exportar-cena.mjs",
+    "blender:assets": "node scripts/assets-blender.mjs",
+    "blender:vegetacao": "node scripts/render-blender.mjs --vegetacao",
+    "blender:construir": "node scripts/render-blender.mjs --so-construir",
+    "blender:fotogramas": "node scripts/render-blender.mjs --fotogramas",
+    "blender": "node scripts/render-blender.mjs",
+    "blender:rascunho": "node scripts/render-blender.mjs --rascunho"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
