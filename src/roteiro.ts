@@ -72,11 +72,11 @@ export type SceneDef = {
 export const SCENES: SceneDef[] = [
   {
     id: 'abertura',
-    seconds: 19,
+    seconds: 20,
     highlights: [],
     narracao: [
       { texto: 'Este é o nosso 2026, contado entrega a entrega.', fala: 'Este é o nosso dois mil e vinte e seis, contado entrega a entrega.', at: 1.0 },
-      { texto: 'Começámos com um terreno vazio. Cada andar que cai é uma entrega fechada no Jira.', at: 9.8 },
+      { texto: 'Aterrámos numa cratera vazia. Cada módulo que se acende é uma entrega fechada no Jira.', at: 10.2 },
     ],
     cards: [{ text: '{total} entregas. 1 equipa.', at: 6.7, dur: 2.9 }],
   },
@@ -90,8 +90,8 @@ export const SCENES: SceneDef[] = [
       { text: 'Pagamentos com MB WAY na app', keys: ['ACME-26'] },
     ],
     narracao: [
-      { texto: 'Janeiro começou pelas fundações: servidores novos, numa cloud nova.' },
-      { texto: 'No armazém chegou o painel das encomendas, e a app passou a aceitar MB WAY.' },
+      { texto: 'Janeiro foi de montar a base: servidores novos, numa cloud nova.' },
+      { texto: 'O armazém abriu com o painel das encomendas, e a app passou a aceitar MB WAY.' },
     ],
   },
   {
@@ -103,8 +103,8 @@ export const SCENES: SceneDef[] = [
       { text: 'Recolhas do armazém sincronizadas com o ERP', keys: ['ACME-55'] },
     ],
     narracao: [
-      { texto: 'Em fevereiro, o assistente aprendeu a responder sobre encomendas, com uma equipa de agentes.' },
-      { texto: 'E as recolhas do armazém passaram a falar com o ERP.' },
+      { texto: 'Em fevereiro, o assistente deixou de trabalhar sozinho: passou a ser uma equipa de agentes.' },
+      { texto: 'E o armazém ligou-se ao ERP: as recolhas passaram a chegar sozinhas.' },
     ],
   },
   {
@@ -116,8 +116,8 @@ export const SCENES: SceneDef[] = [
       { text: 'Stock e lotes no armazém', keys: ['ACME-90'] },
     ],
     narracao: [
-      { texto: 'Em março, ganhámos olhos para tudo: Grafana, alertas e OpenTelemetry.' },
-      { texto: 'E no armazém chegaram o stock e os lotes.' },
+      { texto: 'Em março abrimos o observatório: Grafana, alertas e OpenTelemetry, para ver tudo em tempo real.' },
+      { texto: 'E à porta do armazém chegaram o stock e os lotes.' },
     ],
   },
   {
@@ -130,26 +130,26 @@ export const SCENES: SceneDef[] = [
     ],
     narracao: [
       { texto: 'Abril levou o assistente às primeiras cinco lojas, e ao bolso de cada cliente, na app.' },
-      { texto: 'E a faturação passou a ser eletrónica, com QR code.' },
+      { texto: 'A torre de comunicações abriu-se aos parceiros, e a faturação passou a ser eletrónica.' },
     ],
   },
   {
     id: 'm05',
     month: 4,
-    seconds: 18,
+    seconds: 20,
     highlights: [
       { text: 'Construtor de agentes e agentes autónomos por horário', keys: ['ACME-133', 'ACME-146'] },
       { text: 'Devoluções com recolha ao domicílio', keys: ['ACME-152'] },
     ],
     narracao: [
-      { texto: 'Maio pôs agentes de IA a trabalhar sozinhos, por horário.' },
+      { texto: 'Maio abriu a oficina dos agentes: agentes de IA que trabalham sozinhos, por horário.' },
       { texto: 'E as devoluções passaram a ser recolhidas em casa do cliente.' },
     ],
   },
   {
     id: 'm06',
     month: 5,
-    seconds: 21,
+    seconds: 23,
     tag: 'nasce a Loja Online',
     highlights: [
       { text: 'Kickoff da Loja Online, arquitetura e base de dados do catálogo', keys: ['LOJA-7', 'LOJA-9'] },
@@ -157,73 +157,68 @@ export const SCENES: SceneDef[] = [
       { text: 'Assistente 2.0 em produção', keys: ['ACME-173'] },
     ],
     narracao: [
-      { texto: 'Junho trouxe uma obra nova: a Loja Online.' },
-      { texto: 'Primeiro, as fundações: arquitetura, catálogo e contas de cliente.' },
+      { texto: 'Junho trouxe uma obra nova, na borda da cratera: a cúpula da Loja Online.' },
+      { texto: 'Primeiro, a estrutura: arquitetura, catálogo e contas de cliente.' },
       { texto: 'Pelo caminho, o assistente chegou à versão 2.0.', fala: 'Pelo caminho, o assistente chegou à versão dois ponto zero.' },
     ],
   },
   {
     id: 'm07',
     month: 6,
-    seconds: 20,
+    seconds: 21,
     highlights: [
       { text: 'Página de produto, pesquisa com filtros e carrinho de compras', keys: ['LOJA-19', 'LOJA-21', 'LOJA-29'] },
       { text: 'Integração com o marketplace', keys: ['ACME-202'] },
     ],
     narracao: [
-      { texto: 'Em julho, a loja ganhou montra: páginas de produto, pesquisa e carrinho.' },
+      { texto: 'Em julho, a cúpula encheu-se de painéis: páginas de produto, pesquisa e carrinho.' },
       { texto: 'E o nosso catálogo chegou ao marketplace.' },
+      { texto: 'Ao cair da noite, a cúpula acendeu-se por dentro.' },
     ],
   },
   {
     id: 'm08',
     month: 7,
-    seconds: 18,
+    seconds: 17,
     highlights: [
       { text: 'Checkout em três passos, com cartão e MB WAY', keys: ['LOJA-31', 'LOJA-38'] },
       { text: 'Limite de chamadas ao LLM por utilizador', keys: ['ACME-230'] },
     ],
     narracao: [
-      { texto: 'Agosto fechou o círculo: checkout em três passos, com cartão e MB WAY.' },
+      { texto: 'Agosto encheu a cúpula de bancas: checkout em três passos, com cartão e MB WAY.' },
       { texto: 'E o assistente aprendeu a poupar: cada utilizador tem um limite de chamadas.' },
     ],
   },
   {
     id: 'm09',
     month: 8,
-    seconds: 19,
+    seconds: 18,
     highlights: [
       { text: 'Conta de cliente com histórico, lista de desejos e avaliações', keys: ['LOJA-55', 'LOJA-56', 'LOJA-59'] },
       { text: 'Gestão de ocorrências nas entregas', keys: ['ACME-253'] },
     ],
     narracao: [
       { texto: 'Em setembro, cada cliente ganhou a sua conta, com lista de desejos e avaliações.' },
-      { texto: 'Na obra, subiu uma bandeira por cada épico da loja.' },
+      { texto: 'A cúpula acendeu-se, e os dados de toda a colónia começaram a chegar-lhe.' },
     ],
   },
   {
     id: 'm10',
     month: 9,
-    seconds: 19,
+    seconds: 18,
     highlights: [
       { text: 'Nova versão do ERP validada módulo a módulo', keys: ['ACME-268', 'ACME-279'] },
       { text: 'Cluster Kubernetes em produção e login único', keys: ['ACME-273', 'ACME-286'] },
     ],
     narracao: [
-      { texto: 'Outubro foi de obras por baixo do capô: uma versão nova do ERP, validada módulo a módulo.' },
+      { texto: 'Em outubro trocámos o núcleo do reator sem apagar a luz: uma versão nova do ERP, validada módulo a módulo.' },
       { texto: 'E a infraestrutura mudou-se para Kubernetes, com um só login para tudo.' },
-    ],
-    // Exemplo de câmara à mão: começa na central (lugar 3) e acaba no data center (lugar 4).
-    cam: [
-      { t: 1.5, target: 'lugar3', dist: 26, az: 0.9, el: 0.5 },
-      { t: 9, target: 'lugar3', dist: 22, az: 1.1, el: 0.46 },
-      { t: 19, target: 'lugar4', dist: 30, az: 1.3, el: 0.55 },
     ],
   },
   {
     id: 'm11',
     month: 10,
-    seconds: 23,
+    seconds: 24,
     tag: 'mês recorde',
     highlights: [
       { text: 'Testes de carga e migração dos clientes antigos', keys: ['LOJA-92', 'LOJA-97'] },
@@ -231,13 +226,9 @@ export const SCENES: SceneDef[] = [
       { text: 'Assistente e loja no cluster Kubernetes', keys: ['ACME-321'] },
     ],
     narracao: [
-      { texto: 'Novembro foi a reta final: testes de carga e os clientes antigos migrados.' },
+      { texto: 'Novembro trouxe uma tempestade de poeira, e a reta final: testes de carga e os clientes antigos migrados.' },
       { texto: 'A 18 de novembro, a Loja Online abriu as portas.', fala: 'A dezoito de novembro, a Loja Online abriu as portas.' },
       { texto: 'Sessenta e cinco entregas. O nosso mês mais forte.' },
-    ],
-    cam: [
-      { t: 1.5, target: 'lugar6', dist: 30, az: 0.55, el: 0.55 },
-      { t: 23, target: 'overview', dist: 54, az: 1.6, el: 0.5 },
     ],
   },
   {
@@ -248,7 +239,7 @@ export const SCENES: SceneDef[] = [
     highlights: [{ text: 'Cartões-oferta e painel de vendas da loja', keys: ['LOJA-113', 'LOJA-117'] }],
     narracao: [
       { texto: 'Dezembro trouxe cartões-oferta e um painel de vendas para a loja.' },
-      { texto: 'E dezembro ainda não acabou.' },
+      { texto: 'No placar do ano, cada barra é um mês. E dezembro ainda não acabou.' },
     ],
   },
   {
@@ -256,7 +247,7 @@ export const SCENES: SceneDef[] = [
     seconds: 23,
     highlights: [],
     narracao: [
-      { texto: 'Doze meses. Uma cidade feita a muitas mãos.', at: 0.3 },
+      { texto: 'Doze meses. Uma colónia feita a muitas mãos.', at: 0.3 },
       // O cartão já mostra estas palavras.
       { texto: 'Obrigado, Equipa.', semLegenda: true, at: 6.95 },
       { texto: 'Que venha 2027.', fala: 'Que venha dois mil e vinte e sete.', at: 14 },
