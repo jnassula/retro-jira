@@ -52,3 +52,17 @@ Regras do roteiro:
   recebe-os já calculados num JSON.
 - Ids internos dos lugares: `lugar1` … `lugar6` (`src/config.ts`). Nome e cor vêm sempre da configuração.
 - Comentários e nomes em português, como no resto do código.
+
+## Esta história
+
+A cidade, renderizada no Blender. Lugares: 1 armazém e camiões, 2 torre ao centro, 3 central com chaminés,
+4 data center, 5 mercado, 6 a obra nova (vedação e grua em junho, portão em julho, bandeiras dos épicos em setembro,
+inauguração com holofotes em novembro). O que se vê em cada cena está na tabela "Esta história" do README; os tempos
+dos eventos estão em `src/city/eventos.ts`.
+
+- A câmara vem do roteiro (`cam` de cada cena; sem `cam`, plano automático em `src/city/camera.ts`). Se mexer nas
+  durações ou nos destaques, confira que a câmara ainda mostra o que a fala diz. Afine com `npm run dev` (a mesma
+  cidade e a mesma câmara, em three.js) e confirme com `npm run blender:fotogramas -- <frames> --escala 40`.
+- Esta história não usa marcas de narração (`marca`).
+- O Blender lê tudo de `out/blender/cena.json` (`src/blender/exportar.ts` e `src/blender/cidade.ts`); a lógica fica
+  no TypeScript, a geometria e os materiais em `blender/rc/`.

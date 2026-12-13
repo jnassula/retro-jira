@@ -1,11 +1,13 @@
 // O que o Blender precisa para montar e animar a história (out/blender/cena.json, por `npm run cena`):
 // as cenas, uma entrega por frame em que o contador do ecrã a conta, os seis lugares com o nome e a cor do seu
-// grupo, e os momentos ligados à narração. As posições calculam-se no Blender: cada história tem a sua planta.
+// grupo, e os momentos ligados à narração. Nesta história (a cidade), a planta, os andares, os eventos e a câmara
+// vêm já calculados do TypeScript (src/blender/cidade.ts), os mesmos da pré-visualização three.js.
 
 import { ANO, CONFIG, corDoLugar, grupoDoLugar, LUGARES, nomeCurtoDoLugar, nomeDoLugar } from '../config';
 import { DATA, DROPS, EPICOS_OBRA } from '../data';
 import { MOMENTOS } from '../narracao';
 import { FPS, HEIGHT, TIMELINE, TOTAL_FRAMES, WIDTH } from '../timeline';
+import { exportarCidade, geometriaDoBairro } from './cidade';
 
 export function exportarCena() {
   return {
@@ -28,6 +30,7 @@ export function exportarCena() {
       cor: corDoLugar(id),
       temGrupo: !!grupoDoLugar(id),
       total: DATA.byDistrict[id] ?? 0,
+      ...geometriaDoBairro(id),
     })),
     /** Uma por entrega, por ordem: `frame` é quando o contador do ecrã a conta. */
     entregas: DROPS.map((d) => ({ chave: d.key, bairro: d.district, frame: d.landFrame })),
@@ -35,5 +38,6 @@ export function exportarCena() {
     epicosObra: EPICOS_OBRA,
     /** Falas com `marca` no roteiro: frame em que a voz começa e acaba. */
     momentos: MOMENTOS,
+    ...exportarCidade(),
   };
 }
