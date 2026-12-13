@@ -39,6 +39,17 @@ Regras do roteiro:
   da história pede.
 - Depois de escrever: `npm run typecheck` e veja com `npm run dev`.
 
+## Esta história: o parque de diversões
+
+- Lugares: 1 comboio de carga, 2 casa dos robôs (e a oficina, a partir de maio), 3 carrossel, 4 torre panorâmica
+  (antes de março, as lâmpadas do lugar 4 acendem-se por cima dos geradores), 5 palco, 6 a roda gigante que se
+  constrói a partir de junho e começa a girar em julho. Cada entrega é uma lâmpada na cor do grupo, na diversão do
+  seu lugar.
+- O que acontece em cada mês: README, secção "Esta história: o parque de diversões" → "O que se vê em cada mês".
+- Não usa marcas de narração (`marca`).
+- Código da cena em `blender/parque/` (planos de câmara e durações de desenho em `camara.py`); fotogramas para
+  verificar: `npm run blender:fotogramas -- <frames> --escala 40 --amostras 8`.
+
 ## Narração e render
 
 - `npm run narracao` gera só as falas novas ou alteradas. Com ElevenLabs precisa de `ELEVENLABS_API_KEY`.
