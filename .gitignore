@@ -1,0 +1,16 @@
+node_modules
+dist
+out
+.DS_Store
+*.blend1
+__pycache__/
+blender/assets
+
+# O export do Jira fica fora do git (o "todos os campos" traz descrições e comentários).
+# Só o exemplo fictício é versionado.
+data/*
+!data/exemplo-jira.csv
+!data/LEIA-ME.md
+
+# A narração gerada diz o que a sua equipa fez no ano: fica fora do git.
+public/audio/narracao/

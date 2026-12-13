@@ -1,0 +1,289 @@
+/* Camada 2D. O palco tem sempre 1920×1080 px; o player só o escala. */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: #fff;
+  font-family: 'Instrument Sans Variable', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dot {
+  opacity: 0.55;
+  margin: 0 0.35em;
+}
+
+/* Escurece o canto do cabeçalho para o texto ler bem sobre céu claro. */
+.scrim-tl {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 1100px 620px at 0% 0%, rgba(7, 12, 24, 0.62), rgba(7, 12, 24, 0) 70%),
+    linear-gradient(0deg, rgba(7, 12, 24, 0.5) 0%, rgba(7, 12, 24, 0) 22%);
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.month-header {
+  position: absolute;
+  left: 96px;
+  top: 78px;
+}
+
+.eyebrow,
+.opening-eyebrow {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.month-name {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: 148px;
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  margin-top: 14px;
+  text-shadow: 0 6px 40px rgba(0, 0, 0, 0.35);
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 18px 9px;
+  border-radius: 999px;
+  background: #ff5b3a;
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.counter {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.counter-num {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: 84px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #6ff0a6;
+  /* sombra escura e justa: o número tem de se ler por cima de cenários claros e coloridos */
+  text-shadow: 0 2px 14px rgba(5, 8, 16, 0.85), 0 0 3px rgba(5, 8, 16, 0.7);
+}
+
+.counter-label {
+  font-size: 30px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 2px 14px rgba(5, 8, 16, 0.85), 0 0 2px rgba(5, 8, 16, 0.6);
+}
+
+/* ---------- Destaques ---------- */
+
+.highlights {
+  position: absolute;
+  right: 88px;
+  top: 96px;
+  width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.highlight {
+  background: rgba(10, 16, 28, 0.78);
+  border-left: 6px solid #fff;
+  border-radius: 14px;
+  padding: 20px 26px 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+}
+
+.highlight-text {
+  font-size: 29px;
+  font-weight: 550;
+  line-height: 1.28;
+  letter-spacing: -0.005em;
+}
+
+.highlight-keys {
+  margin-top: 10px;
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* ---------- Legenda ---------- */
+
+.caption {
+  position: absolute;
+  left: 50%;
+  bottom: 132px;
+  max-width: 1300px;
+  padding: 14px 30px 16px;
+  border-radius: 12px;
+  background: rgba(8, 12, 22, 0.72);
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+/* ---------- Cartões centrais ---------- */
+
+.letterbox {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 96px;
+  background: #05070c;
+}
+.letterbox.top {
+  top: 0;
+}
+.letterbox.bottom {
+  bottom: 0;
+}
+
+.card-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 1200px 520px at 50% 50%, rgba(5, 8, 16, 0.9), rgba(5, 8, 16, 0.2));
+}
+
+.card {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+}
+
+.card-text {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: 104px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.card-sub {
+  margin-top: 26px;
+  font-size: 46px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-big .card-text {
+  font-size: 96px;
+}
+
+/* ---------- Barra do ano ---------- */
+
+.yearbar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 44px;
+}
+
+.yearbar-track {
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+}
+
+.yearbar-fill {
+  height: 100%;
+  background: #6ff0a6;
+  border-radius: 3px;
+}
+
+.yearbar-months {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  margin-top: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+.yearbar-months .done {
+  color: rgba(255, 255, 255, 0.7);
+}
+.yearbar-months .on {
+  color: #fff;
+}
+
+.yearbar-total {
+  position: absolute;
+  right: 0;
+  bottom: 40px;
+  font-size: 22px;
+  color: rgba(255, 255, 255, 0.85);
+}
+.yearbar-total strong {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Abertura e fecho ---------- */
+
+.opening-year {
+  position: absolute;
+  left: 50%;
+  top: 150px;
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: 300px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  text-shadow: 0 10px 80px rgba(255, 170, 110, 0.35);
+}
+
+.opening-eyebrow {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 470px;
+  text-align: center;
+}
+
+.credits {
+  position: absolute;
+  left: 50%;
+  top: 690px;
+  width: 1100px; /* 8 nomes em duas linhas de 4 */
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 48px;
+  font-size: 30px;
+  font-weight: 550;
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 2px 14px rgba(5, 8, 16, 0.85), 0 0 2px rgba(5, 8, 16, 0.6);
+}
+
+.source {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 120px;
+  text-align: center;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.5);
+}

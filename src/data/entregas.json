@@ -1,0 +1,4300 @@
+{
+ "fonte": "Jira · projetos ACME e LOJA",
+ "ano": 2026,
+ "dataAte": "2026-12-11",
+ "total": 449,
+ "byDistrict": {
+  "lugar3": 67,
+  "lugar5": 53,
+  "lugar4": 68,
+  "lugar2": 81,
+  "lugar1": 67,
+  "lugar6": 113
+ },
+ "months": [
+  {
+   "id": "2026-01",
+   "label": "Janeiro",
+   "short": "Jan",
+   "total": 25,
+   "byProject": {
+    "ACME": 25,
+    "LOJA": 0
+   },
+   "byDistrict": {
+    "lugar3": 5,
+    "lugar5": 4,
+    "lugar4": 6,
+    "lugar2": 4,
+    "lugar1": 6
+   }
+  },
+  {
+   "id": "2026-02",
+   "label": "Fevereiro",
+   "short": "Fev",
+   "total": 29,
+   "byProject": {
+    "ACME": 29,
+    "LOJA": 0
+   },
+   "byDistrict": {
+    "lugar4": 4,
+    "lugar2": 8,
+    "lugar5": 5,
+    "lugar1": 7,
+    "lugar3": 5
+   }
+  },
+  {
+   "id": "2026-03",
+   "label": "Março",
+   "short": "Mar",
+   "total": 32,
+   "byProject": {
+    "ACME": 32,
+    "LOJA": 0
+   },
+   "byDistrict": {
+    "lugar2": 6,
+    "lugar3": 5,
+    "lugar1": 8,
+    "lugar4": 9,
+    "lugar5": 4
+   }
+  },
+  {
+   "id": "2026-04",
+   "label": "Abril",
+   "short": "Abr",
+   "total": 34,
+   "byProject": {
+    "ACME": 34,
+    "LOJA": 0
+   },
+   "byDistrict": {
+    "lugar4": 5,
+    "lugar3": 6,
+    "lugar1": 7,
+    "lugar2": 10,
+    "lugar5": 6
+   }
+  },
+  {
+   "id": "2026-05",
+   "label": "Maio",
+   "short": "Mai",
+   "total": 32,
+   "byProject": {
+    "ACME": 32,
+    "LOJA": 0
+   },
+   "byDistrict": {
+    "lugar4": 4,
+    "lugar2": 11,
+    "lugar3": 6,
+    "lugar1": 6,
+    "lugar5": 5
+   }
+  },
+  {
+   "id": "2026-06",
+   "label": "Junho",
+   "short": "Jun",
+   "total": 37,
+   "byProject": {
+    "ACME": 28,
+    "LOJA": 9
+   },
+   "byDistrict": {
+    "lugar6": 9,
+    "lugar4": 5,
+    "lugar2": 8,
+    "lugar5": 5,
+    "lugar1": 5,
+    "lugar3": 5
+   }
+  },
+  {
+   "id": "2026-07",
+   "label": "Julho",
+   "short": "Jul",
+   "total": 42,
+   "byProject": {
+    "ACME": 26,
+    "LOJA": 16
+   },
+   "byDistrict": {
+    "lugar1": 6,
+    "lugar6": 16,
+    "lugar3": 4,
+    "lugar4": 4,
+    "lugar2": 7,
+    "lugar5": 5
+   }
+  },
+  {
+   "id": "2026-08",
+   "label": "Agosto",
+   "short": "Ago",
+   "total": 37,
+   "byProject": {
+    "ACME": 22,
+    "LOJA": 15
+   },
+   "byDistrict": {
+    "lugar4": 4,
+    "lugar5": 4,
+    "lugar3": 4,
+    "lugar2": 6,
+    "lugar6": 15,
+    "lugar1": 4
+   }
+  },
+  {
+   "id": "2026-09",
+   "label": "Setembro",
+   "short": "Set",
+   "total": 47,
+   "byProject": {
+    "ACME": 25,
+    "LOJA": 22
+   },
+   "byDistrict": {
+    "lugar4": 5,
+    "lugar5": 4,
+    "lugar6": 22,
+    "lugar3": 5,
+    "lugar1": 5,
+    "lugar2": 6
+   }
+  },
+  {
+   "id": "2026-10",
+   "label": "Outubro",
+   "short": "Out",
+   "total": 48,
+   "byProject": {
+    "ACME": 34,
+    "LOJA": 14
+   },
+   "byDistrict": {
+    "lugar1": 6,
+    "lugar4": 7,
+    "lugar2": 5,
+    "lugar3": 12,
+    "lugar6": 14,
+    "lugar5": 4
+   }
+  },
+  {
+   "id": "2026-11",
+   "label": "Novembro",
+   "short": "Nov",
+   "total": 65,
+   "byProject": {
+    "ACME": 35,
+    "LOJA": 30
+   },
+   "byDistrict": {
+    "lugar6": 30,
+    "lugar1": 4,
+    "lugar4": 12,
+    "lugar2": 7,
+    "lugar3": 7,
+    "lugar5": 5
+   }
+  },
+  {
+   "id": "2026-12",
+   "label": "Dezembro",
+   "short": "Dez",
+   "total": 21,
+   "byProject": {
+    "ACME": 14,
+    "LOJA": 7
+   },
+   "byDistrict": {
+    "lugar2": 3,
+    "lugar1": 3,
+    "lugar4": 3,
+    "lugar6": 7,
+    "lugar3": 3,
+    "lugar5": 2
+   }
+  }
+ ],
+ "responsaveis": [
+  {
+   "nome": "Eva Lopes",
+   "entregas": 96
+  },
+  {
+   "nome": "Carla Mendes",
+   "entregas": 81
+  },
+  {
+   "nome": "Filipe Nunes",
+   "entregas": 76
+  },
+  {
+   "nome": "Diogo Ramos",
+   "entregas": 71
+  },
+  {
+   "nome": "Bruno Costa",
+   "entregas": 48
+  },
+  {
+   "nome": "Ana Sousa",
+   "entregas": 46
+  },
+  {
+   "nome": "Gonçalo Pinto",
+   "entregas": 31
+  }
+ ],
+ "issues": [
+  {
+   "key": "ACME-6",
+   "date": "2026-01-01",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Descontos por quantidade",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-7",
+   "date": "2026-01-01",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Documentação pública da API",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-8",
+   "date": "2026-01-01",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Limpeza de imagens antigas do registo",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-9",
+   "date": "2026-01-02",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Classificação de tickets com IA",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-10",
+   "date": "2026-01-04",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-11",
+   "date": "2026-01-06",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Alertas de atraso na entrega",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-12",
+   "date": "2026-01-06",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Firewall com regras revistas",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-13",
+   "date": "2026-01-08",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Documentação pública da API — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-14",
+   "date": "2026-01-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-15",
+   "date": "2026-01-09",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Migração dos servidores para a nova cloud",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-16",
+   "date": "2026-01-13",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Alertas de stock mínimo",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-17",
+   "date": "2026-01-15",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Painel de encomendas em trânsito",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-18",
+   "date": "2026-01-17",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Base vetorial para documentos internos",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-19",
+   "date": "2026-01-17",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Exportação de envios para Excel",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-20",
+   "date": "2026-01-18",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Monitorização dos tempos de resposta",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-21",
+   "date": "2026-01-19",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Campanha de Natal por e-mail",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-22",
+   "date": "2026-01-19",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Cálculo de portes por peso e zona",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-23",
+   "date": "2026-01-19",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Recolhas agendadas no armazém do Porto",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-24",
+   "date": "2026-01-19",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-25",
+   "date": "2026-01-22",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-26",
+   "date": "2026-01-22",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Pagamentos com MB WAY na app",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-27",
+   "date": "2026-01-23",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Inventário anual no ERP",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-28",
+   "date": "2026-01-27",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Inventário cíclico no armazém",
+   "assignee": "Diogo Ramos",
+   "epic": ""
+  },
+  {
+   "key": "ACME-29",
+   "date": "2026-01-28",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com acesso ao catálogo",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-30",
+   "date": "2026-01-31",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Ambientes de teste por pull request",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-31",
+   "date": "2026-02-01",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Limpeza de imagens antigas do registo — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-32",
+   "date": "2026-02-01",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de uso do assistente",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-33",
+   "date": "2026-02-02",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Página de estado dos serviços",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-34",
+   "date": "2026-02-04",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Cupões de desconto via API",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-35",
+   "date": "2026-02-06",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente responde a perguntas sobre encomendas",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-36",
+   "date": "2026-02-08",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Picking por ondas",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-37",
+   "date": "2026-02-09",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Exportação SAF-T",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-38",
+   "date": "2026-02-10",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Respostas com fontes citadas",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-39",
+   "date": "2026-02-11",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com ferramentas de stock",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-40",
+   "date": "2026-02-11",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Testes de regressão de prompts",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-41",
+   "date": "2026-02-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-42",
+   "date": "2026-02-14",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Mapa de ocupação do armazém — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-43",
+   "date": "2026-02-17",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Alertas de disco cheio",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-44",
+   "date": "2026-02-18",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Ecrã de login da app do armazém",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-45",
+   "date": "2026-02-18",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Fecho de mês mais rápido",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-46",
+   "date": "2026-02-18",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o fornecedor de faturação",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-47",
+   "date": "2026-02-18",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Memória de conversa do assistente",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-48",
+   "date": "2026-02-19",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente passa a usar vários agentes especializados",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-49",
+   "date": "2026-02-20",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-50",
+   "date": "2026-02-21",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Mapa de ocupação do armazém",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-51",
+   "date": "2026-02-23",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Notificação de envio por SMS",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-52",
+   "date": "2026-02-23",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Sincronização de avaliações de produtos",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-53",
+   "date": "2026-02-24",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Base de dados atualizada para a nova versão",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-54",
+   "date": "2026-02-24",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-55",
+   "date": "2026-02-24",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Recolhas sincronizadas com o ERP",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-56",
+   "date": "2026-02-25",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Cupões de desconto via API — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-57",
+   "date": "2026-02-25",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com plataforma de entregas rápidas",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-58",
+   "date": "2026-02-26",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Guia de transporte em PDF",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-59",
+   "date": "2026-02-27",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-60",
+   "date": "2026-03-01",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com acesso ao catálogo — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-61",
+   "date": "2026-03-02",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-62",
+   "date": "2026-03-02",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Fotografia da entrega no momento da receção",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-63",
+   "date": "2026-03-02",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição",
+   "assignee": "Bruno Costa",
+   "epic": ""
+  },
+  {
+   "key": "ACME-64",
+   "date": "2026-03-03",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Alertas de stock mínimo — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-65",
+   "date": "2026-03-05",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Monitorização com Grafana e alertas",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-66",
+   "date": "2026-03-06",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Contagem de volumes por camião",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-67",
+   "date": "2026-03-06",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o serviço de SMS — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-68",
+   "date": "2026-03-07",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Logs centralizados",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-69",
+   "date": "2026-03-07",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de venda replicadas no ERP",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-70",
+   "date": "2026-03-09",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Base de dados atualizada para a nova versão — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-71",
+   "date": "2026-03-10",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Logs centralizados — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-72",
+   "date": "2026-03-11",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Ecrã de login da app do armazém — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-73",
+   "date": "2026-03-11",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Inventário cíclico no armazém (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-74",
+   "date": "2026-03-12",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-75",
+   "date": "2026-03-15",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Campanha de Natal por e-mail — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-76",
+   "date": "2026-03-15",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o serviço de SMS",
+   "assignee": "Diogo Ramos",
+   "epic": ""
+  },
+  {
+   "key": "ACME-77",
+   "date": "2026-03-16",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-78",
+   "date": "2026-03-18",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Inventário cíclico no armazém — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-79",
+   "date": "2026-03-18",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Tracing distribuído com OpenTelemetry",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-80",
+   "date": "2026-03-21",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o fornecedor de faturação — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-81",
+   "date": "2026-03-21",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Resumo automático de reclamações",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-82",
+   "date": "2026-03-22",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-83",
+   "date": "2026-03-22",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente que prepara o relatório semanal",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-84",
+   "date": "2026-03-22",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Página de estado dos serviços — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-85",
+   "date": "2026-03-23",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Sincronização de stock com o ERP",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-86",
+   "date": "2026-03-24",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cache de imagens na CDN",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-87",
+   "date": "2026-03-25",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Ambientes de teste por pull request — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-88",
+   "date": "2026-03-25",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-89",
+   "date": "2026-03-26",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Memória de conversa do assistente — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-90",
+   "date": "2026-03-26",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Stock e lotes no armazém",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-91",
+   "date": "2026-03-30",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com ferramentas de stock — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-92",
+   "date": "2026-04-04",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-93",
+   "date": "2026-04-05",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Centros de custo por departamento",
+   "assignee": "Carla Mendes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-94",
+   "date": "2026-04-05",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Ecrã de login da app do armazém (correções)",
+   "assignee": "Carla Mendes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-95",
+   "date": "2026-04-06",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Alertas de atraso na entrega — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-96",
+   "date": "2026-04-06",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Compactação de contexto nas conversas longas",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-97",
+   "date": "2026-04-07",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Ambiente de produção do assistente",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-98",
+   "date": "2026-04-07",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Ambientes de teste por pull request (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-99",
+   "date": "2026-04-07",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Webhooks para parceiros",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-100",
+   "date": "2026-04-08",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente em piloto em 5 lojas",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-101",
+   "date": "2026-04-09",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Cálculo de portes por peso e zona — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-102",
+   "date": "2026-04-09",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Sincronização de avaliações de produtos — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-103",
+   "date": "2026-04-10",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "API de encomendas para parceiros",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-104",
+   "date": "2026-04-10",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Auditoria de acessos",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-105",
+   "date": "2026-04-10",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Exportação de vendas para a contabilidade",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-106",
+   "date": "2026-04-10",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de administração do assistente",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-107",
+   "date": "2026-04-11",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Inventário anual no ERP — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-108",
+   "date": "2026-04-11",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-109",
+   "date": "2026-04-13",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Fecho de mês mais rápido — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-110",
+   "date": "2026-04-13",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de administração do assistente — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-111",
+   "date": "2026-04-14",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Servidor com GPU para modelos locais — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-112",
+   "date": "2026-04-18",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Ambientes de teste por pull request v2",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-113",
+   "date": "2026-04-19",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o fornecedor de faturação (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-114",
+   "date": "2026-04-19",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "VPN para trabalho remoto",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-115",
+   "date": "2026-04-21",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente na app móvel",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-116",
+   "date": "2026-04-23",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Memória de conversa do assistente (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-117",
+   "date": "2026-04-24",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-118",
+   "date": "2026-04-25",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Exportação de vendas para a contabilidade — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-119",
+   "date": "2026-04-25",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-120",
+   "date": "2026-04-25",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de administração do assistente (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-121",
+   "date": "2026-04-28",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Faturação eletrónica com QR code",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-122",
+   "date": "2026-04-28",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Relatório de margens por loja",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-123",
+   "date": "2026-04-29",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Estado da encomenda em tempo real",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-124",
+   "date": "2026-04-29",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Nova transportadora para as ilhas",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-125",
+   "date": "2026-04-30",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Servidor com GPU para modelos locais",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-126",
+   "date": "2026-05-01",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Backups diários verificados",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-127",
+   "date": "2026-05-01",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Servidor com GPU para modelos locais v2",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-128",
+   "date": "2026-05-02",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Servidor com GPU para modelos locais (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-129",
+   "date": "2026-05-04",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de venda replicadas no ERP — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-130",
+   "date": "2026-05-04",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição — segunda fase",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-131",
+   "date": "2026-05-06",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com acesso ao catálogo (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-132",
+   "date": "2026-05-06",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-133",
+   "date": "2026-05-07",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Construtor de agentes para a equipa de marketing",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-134",
+   "date": "2026-05-08",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Nova transportadora para as ilhas — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-135",
+   "date": "2026-05-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Tradução automática de descrições de produto",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-136",
+   "date": "2026-05-10",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Custos de cloud por equipa",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-137",
+   "date": "2026-05-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com ferramentas de stock (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-138",
+   "date": "2026-05-12",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Certificados TLS automáticos",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-139",
+   "date": "2026-05-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Resumo automático de reclamações — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-140",
+   "date": "2026-05-12",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite v2",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-141",
+   "date": "2026-05-14",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Campanhas segmentadas por e-mail",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-142",
+   "date": "2026-05-17",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente que prepara o relatório semanal — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-143",
+   "date": "2026-05-18",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Fotografia da entrega no momento da receção — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-144",
+   "date": "2026-05-18",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP v2",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-145",
+   "date": "2026-05-19",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: módulo de compras",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-146",
+   "date": "2026-05-20",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agentes autónomos que trabalham por horário",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-147",
+   "date": "2026-05-21",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-148",
+   "date": "2026-05-23",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Feedback dos utilizadores nas respostas",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-149",
+   "date": "2026-05-23",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Modo escuro no assistente",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-150",
+   "date": "2026-05-24",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Feed de produtos para comparadores de preços — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-151",
+   "date": "2026-05-27",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Alertas de atraso na entrega (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-152",
+   "date": "2026-05-27",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Devoluções com recolha ao domicílio",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-153",
+   "date": "2026-05-28",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Sincronização de stock com o ERP — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-154",
+   "date": "2026-05-29",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Feed de produtos para comparadores de preços",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-155",
+   "date": "2026-05-30",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Webhooks para parceiros — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-156",
+   "date": "2026-05-31",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "API de preços para revendedores",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-157",
+   "date": "2026-05-31",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Picking por ondas — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-6",
+   "date": "2026-06-02",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Campanha de lançamento",
+   "assignee": "Eva Lopes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "LOJA-7",
+   "date": "2026-06-02",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Kickoff da Loja Online",
+   "assignee": "Carla Mendes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-158",
+   "date": "2026-06-04",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Backups diários verificados — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-159",
+   "date": "2026-06-07",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de uso do assistente — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-8",
+   "date": "2026-06-08",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Testes de acessibilidade",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-160",
+   "date": "2026-06-09",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com plataforma de entregas rápidas — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-161",
+   "date": "2026-06-09",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Mapa de ocupação do armazém (correções)",
+   "assignee": "Bruno Costa",
+   "epic": ""
+  },
+  {
+   "key": "ACME-162",
+   "date": "2026-06-10",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com plataforma de entregas rápidas (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-163",
+   "date": "2026-06-12",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Sincronização de avaliações de produtos (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-9",
+   "date": "2026-06-12",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Arquitetura e base de dados do catálogo",
+   "assignee": "Carla Mendes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "LOJA-10",
+   "date": "2026-06-12",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente",
+   "assignee": "Eva Lopes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-164",
+   "date": "2026-06-13",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cofre de palavras-passe da equipa — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-165",
+   "date": "2026-06-14",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com acesso ao catálogo v2",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-166",
+   "date": "2026-06-14",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Base vetorial para documentos internos — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-167",
+   "date": "2026-06-15",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Centros de custo por departamento — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-168",
+   "date": "2026-06-15",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Custos de transporte nas faturas",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-169",
+   "date": "2026-06-15",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Recomendações de produtos com embeddings",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-170",
+   "date": "2026-06-15",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Resumo automático de reclamações (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-171",
+   "date": "2026-06-16",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cofre de palavras-passe da equipa",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-172",
+   "date": "2026-06-17",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-173",
+   "date": "2026-06-18",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente 2.0 em produção",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-174",
+   "date": "2026-06-18",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Cálculo de portes por peso e zona (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-175",
+   "date": "2026-06-18",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-176",
+   "date": "2026-06-18",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Leitor de código de barras na receção",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-11",
+   "date": "2026-06-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Analytics da loja",
+   "assignee": "Carla Mendes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "LOJA-12",
+   "date": "2026-06-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Banner de cookies",
+   "assignee": "Filipe Nunes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-177",
+   "date": "2026-06-20",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Modo escuro no assistente (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-178",
+   "date": "2026-06-20",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Modo escuro no assistente — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-179",
+   "date": "2026-06-22",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Gestor de segredos",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-180",
+   "date": "2026-06-23",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Notificação de envio por SMS — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-13",
+   "date": "2026-06-25",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Autenticação de clientes",
+   "assignee": "Carla Mendes",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-181",
+   "date": "2026-06-26",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o programa de fidelização — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-182",
+   "date": "2026-06-26",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Logs centralizados (correções)",
+   "assignee": "Ana Sousa",
+   "epic": ""
+  },
+  {
+   "key": "ACME-183",
+   "date": "2026-06-26",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas v2",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-184",
+   "date": "2026-06-27",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o programa de fidelização",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-14",
+   "date": "2026-06-27",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Gestão de banners",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Fundações da loja"
+  },
+  {
+   "key": "ACME-185",
+   "date": "2026-06-29",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Picking por ondas (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-186",
+   "date": "2026-07-01",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Fotografia da entrega no momento da receção (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-15",
+   "date": "2026-07-01",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Cálculo de portes no carrinho",
+   "assignee": "Eva Lopes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-187",
+   "date": "2026-07-04",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-16",
+   "date": "2026-07-06",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recolha na loja",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-17",
+   "date": "2026-07-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Listagem por categoria",
+   "assignee": "Filipe Nunes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-188",
+   "date": "2026-07-08",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Gestor de segredos — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-189",
+   "date": "2026-07-09",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cache de imagens na CDN — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-190",
+   "date": "2026-07-09",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Etiquetas de envio com código QR",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-191",
+   "date": "2026-07-10",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Compactação de contexto nas conversas longas — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-18",
+   "date": "2026-07-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Campanha de lançamento — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-19",
+   "date": "2026-07-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de produto",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-192",
+   "date": "2026-07-11",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios v2",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-193",
+   "date": "2026-07-12",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-194",
+   "date": "2026-07-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Recomendações de produtos com embeddings — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-195",
+   "date": "2026-07-13",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Avaliação automática das respostas do assistente — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-196",
+   "date": "2026-07-14",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Newsletter automática com produtos novos",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-20",
+   "date": "2026-07-15",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Listagem por categoria — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-21",
+   "date": "2026-07-17",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Pesquisa com filtros",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-197",
+   "date": "2026-07-18",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "API de preços para revendedores — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-198",
+   "date": "2026-07-18",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Avaliação automática das respostas do assistente",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-199",
+   "date": "2026-07-19",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Inventário anual no ERP (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-200",
+   "date": "2026-07-19",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de administração do assistente v2",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-22",
+   "date": "2026-07-20",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Imagens de produto otimizadas",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-23",
+   "date": "2026-07-20",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recomendações na página de produto",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-201",
+   "date": "2026-07-23",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "API de encomendas para parceiros — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-202",
+   "date": "2026-07-23",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o marketplace",
+   "assignee": "Bruno Costa",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-24",
+   "date": "2026-07-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "SEO das páginas de produto",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-203",
+   "date": "2026-07-25",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Alertas de atraso na entrega v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-204",
+   "date": "2026-07-25",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Custos de cloud por equipa — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-205",
+   "date": "2026-07-25",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Página de estado dos serviços (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-206",
+   "date": "2026-07-26",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Fotografia da entrega no momento da receção v2",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-25",
+   "date": "2026-07-27",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recuperação de palavra-passe",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-207",
+   "date": "2026-07-28",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com plataforma de entregas rápidas v2",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-208",
+   "date": "2026-07-28",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Recomendações de produtos com embeddings (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-26",
+   "date": "2026-07-28",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Envio grátis acima de 50 €",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-27",
+   "date": "2026-07-28",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página 404 da loja",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-209",
+   "date": "2026-07-29",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Base vetorial para documentos internos (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-210",
+   "date": "2026-07-29",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Estado da encomenda em tempo real — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-28",
+   "date": "2026-07-29",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-211",
+   "date": "2026-07-30",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Relatório diário de expedição para Lisboa e Porto",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-29",
+   "date": "2026-07-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Carrinho de compras",
+   "assignee": "Filipe Nunes",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "LOJA-30",
+   "date": "2026-07-31",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "SEO das páginas de produto — melhorias",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Catálogo"
+  },
+  {
+   "key": "ACME-212",
+   "date": "2026-08-01",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "VPN para trabalho remoto — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-213",
+   "date": "2026-08-02",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Campanha de Natal por e-mail (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-214",
+   "date": "2026-08-02",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Exportação SAF-T — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-215",
+   "date": "2026-08-04",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Réplicas de leitura da base de dados",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-216",
+   "date": "2026-08-06",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Alertas de disco cheio — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-217",
+   "date": "2026-08-06",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Atualização das dependências do motor de IA",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-218",
+   "date": "2026-08-06",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cache de imagens na CDN (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-219",
+   "date": "2026-08-06",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas v2",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-31",
+   "date": "2026-08-06",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Checkout em três passos",
+   "assignee": "Filipe Nunes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-32",
+   "date": "2026-08-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ambiente de desenvolvimento da loja",
+   "assignee": "Eva Lopes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-33",
+   "date": "2026-08-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ordenação por popularidade",
+   "assignee": "Carla Mendes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-220",
+   "date": "2026-08-11",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o serviço de SMS (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-34",
+   "date": "2026-08-11",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Campanha de lançamento (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-221",
+   "date": "2026-08-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Compactação de contexto nas conversas longas (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-35",
+   "date": "2026-08-17",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-222",
+   "date": "2026-08-18",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Exportação de conversas",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-36",
+   "date": "2026-08-18",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Checkout como convidado",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-223",
+   "date": "2026-08-19",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Ecrã de login da app do armazém v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-224",
+   "date": "2026-08-19",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Guia de transporte em PDF — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-37",
+   "date": "2026-08-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de contactos",
+   "assignee": "Eva Lopes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-225",
+   "date": "2026-08-20",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Custos de transporte nas faturas — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-226",
+   "date": "2026-08-20",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Fotografia da entrega no momento da receção — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-38",
+   "date": "2026-08-20",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Pagamento com cartão e MB WAY no checkout",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-39",
+   "date": "2026-08-20",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Política de devoluções na loja",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-40",
+   "date": "2026-08-21",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de promoções",
+   "assignee": "Carla Mendes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-227",
+   "date": "2026-08-22",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "API de encomendas para parceiros (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-228",
+   "date": "2026-08-22",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Tradução automática de descrições de produto — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-229",
+   "date": "2026-08-23",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Notas de crédito automáticas para Lisboa e Porto",
+   "assignee": "Filipe Nunes",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-41",
+   "date": "2026-08-23",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Design system da loja — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-42",
+   "date": "2026-08-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Embrulho de presente no checkout",
+   "assignee": "Carla Mendes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "LOJA-43",
+   "date": "2026-08-25",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Moradas guardadas",
+   "assignee": "Eva Lopes",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-230",
+   "date": "2026-08-26",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Limite de chamadas ao LLM por utilizador",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-231",
+   "date": "2026-08-26",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de uso do assistente (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-44",
+   "date": "2026-08-27",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recomendações na página de produto — melhorias",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-232",
+   "date": "2026-08-28",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Impressão em várias impressoras de etiquetas",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-233",
+   "date": "2026-08-30",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Limites de pedidos na API",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-45",
+   "date": "2026-08-31",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Design system da loja",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Checkout e pagamentos"
+  },
+  {
+   "key": "ACME-234",
+   "date": "2026-09-02",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Alertas de disco cheio (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-235",
+   "date": "2026-09-02",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Backups diários verificados (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-236",
+   "date": "2026-09-02",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Chaves de API por parceiro",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-46",
+   "date": "2026-09-02",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Comparação de produtos",
+   "assignee": "Filipe Nunes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-237",
+   "date": "2026-09-04",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas — segunda fase",
+   "assignee": "Carla Mendes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-238",
+   "date": "2026-09-04",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com plataforma de entregas rápidas — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-239",
+   "date": "2026-09-04",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Reserva de stock por encomenda",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-47",
+   "date": "2026-09-04",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Gestão de banners — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-48",
+   "date": "2026-09-05",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Banner de cookies (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-49",
+   "date": "2026-09-05",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Monitorização da loja",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-240",
+   "date": "2026-09-07",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Documentação pública da API (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-241",
+   "date": "2026-09-07",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Nova transportadora para as ilhas (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-242",
+   "date": "2026-09-07",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP para Lisboa e Porto",
+   "assignee": "Carla Mendes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-243",
+   "date": "2026-09-07",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Webhooks para parceiros (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-50",
+   "date": "2026-09-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Checkout como convidado (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-51",
+   "date": "2026-09-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página inicial com destaques",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-244",
+   "date": "2026-09-08",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Fecho de mês mais rápido (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-245",
+   "date": "2026-09-08",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de uso do assistente v2",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-52",
+   "date": "2026-09-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Cupões no checkout",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-53",
+   "date": "2026-09-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Moradas guardadas — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-246",
+   "date": "2026-09-12",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Atualização do sistema operativo dos servidores",
+   "assignee": "Filipe Nunes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-247",
+   "date": "2026-09-12",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Landing page do assistente",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-54",
+   "date": "2026-09-12",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ambiente de desenvolvimento da loja — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-55",
+   "date": "2026-09-14",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Conta de cliente com histórico de encomendas",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-56",
+   "date": "2026-09-14",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Lista de desejos",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-248",
+   "date": "2026-09-15",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Memória de conversa do assistente v2",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-57",
+   "date": "2026-09-16",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente v2",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-249",
+   "date": "2026-09-19",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Separação de encomendas urgentes",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-58",
+   "date": "2026-09-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Comparação de produtos — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-250",
+   "date": "2026-09-20",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Separação de encomendas urgentes — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-59",
+   "date": "2026-09-22",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Avaliações de produtos",
+   "assignee": "Eva Lopes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-60",
+   "date": "2026-09-23",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de promoções (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-251",
+   "date": "2026-09-24",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-252",
+   "date": "2026-09-24",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Tradução automática de descrições de produto (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-253",
+   "date": "2026-09-25",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Gestão de ocorrências nas entregas",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-254",
+   "date": "2026-09-25",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Modo escuro no assistente v2",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-255",
+   "date": "2026-09-25",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de administração do assistente — segunda fase",
+   "assignee": "Filipe Nunes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-61",
+   "date": "2026-09-26",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Notificações de stock reposto",
+   "assignee": "Filipe Nunes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-62",
+   "date": "2026-09-26",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recuperação de palavra-passe — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-256",
+   "date": "2026-09-27",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Reconciliação bancária automática",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-257",
+   "date": "2026-09-28",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cache de imagens na CDN v2",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-258",
+   "date": "2026-09-28",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Rotação de chaves de acesso",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-63",
+   "date": "2026-09-28",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Checkout como convidado — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-64",
+   "date": "2026-09-29",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página 404 da loja — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-65",
+   "date": "2026-09-29",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de promoções — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-66",
+   "date": "2026-09-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Banner de cookies — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "LOJA-67",
+   "date": "2026-09-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Envio grátis acima de 50 € — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Conta de cliente"
+  },
+  {
+   "key": "ACME-259",
+   "date": "2026-10-01",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Cálculo de portes por peso e zona v2",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-260",
+   "date": "2026-10-02",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Certificados TLS automáticos — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-261",
+   "date": "2026-10-03",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Resumo automático de reclamações v2",
+   "assignee": "Bruno Costa",
+   "epic": ""
+  },
+  {
+   "key": "ACME-262",
+   "date": "2026-10-06",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Reconciliação bancária automática — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-68",
+   "date": "2026-10-06",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Listagem por categoria (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-69",
+   "date": "2026-10-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ordenação por popularidade — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-70",
+   "date": "2026-10-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Testes de acessibilidade (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-263",
+   "date": "2026-10-08",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o fornecedor de faturação v2",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-264",
+   "date": "2026-10-08",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-265",
+   "date": "2026-10-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente v2",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-266",
+   "date": "2026-10-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-267",
+   "date": "2026-10-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Classificação de tickets com IA — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-268",
+   "date": "2026-10-09",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: faturas e encomendas validadas",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-269",
+   "date": "2026-10-11",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cofre de palavras-passe da equipa (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-270",
+   "date": "2026-10-11",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Reserva de stock por encomenda — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-271",
+   "date": "2026-10-13",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Alertas de stock mínimo (correções)",
+   "assignee": "Carla Mendes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-272",
+   "date": "2026-10-15",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente que prepara o relatório semanal (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-273",
+   "date": "2026-10-15",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Cluster Kubernetes em produção",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-274",
+   "date": "2026-10-15",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP para Lisboa e Porto",
+   "assignee": "Diogo Ramos",
+   "epic": ""
+  },
+  {
+   "key": "ACME-275",
+   "date": "2026-10-16",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Custos de transporte nas faturas (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-276",
+   "date": "2026-10-16",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o programa de fidelização (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-71",
+   "date": "2026-10-16",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Analytics da loja (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-277",
+   "date": "2026-10-17",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Integração com o serviço de SMS v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-72",
+   "date": "2026-10-17",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Termos e condições",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-278",
+   "date": "2026-10-18",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: módulo de stock — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-73",
+   "date": "2026-10-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recolha na loja — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-74",
+   "date": "2026-10-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "SEO das páginas de produto (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-75",
+   "date": "2026-10-19",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Testes de acessibilidade — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-279",
+   "date": "2026-10-21",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: contactos e produtos validados",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-280",
+   "date": "2026-10-22",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Fecho de mês mais rápido v2",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-281",
+   "date": "2026-10-22",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Mapa de ocupação do armazém v2",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-282",
+   "date": "2026-10-22",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: relatórios para Lisboa e Porto",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-283",
+   "date": "2026-10-22",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Validação de NIF de clientes",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-76",
+   "date": "2026-10-22",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Notificações de stock reposto — melhorias",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-284",
+   "date": "2026-10-24",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Atualização do sistema operativo dos servidores — melhorias",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-77",
+   "date": "2026-10-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Imagens de produto otimizadas — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-285",
+   "date": "2026-10-25",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Exportação SAF-T (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-78",
+   "date": "2026-10-26",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Analytics da loja — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-286",
+   "date": "2026-10-27",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Login único (SSO) para as ferramentas internas",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-79",
+   "date": "2026-10-29",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Filtros por preço",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-287",
+   "date": "2026-10-30",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Estado da encomenda em tempo real (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-288",
+   "date": "2026-10-30",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "VPN para trabalho remoto (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-80",
+   "date": "2026-10-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Campanha de lançamento v2",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-81",
+   "date": "2026-10-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de promoções v2",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-289",
+   "date": "2026-10-31",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Catálogo para redes sociais",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-290",
+   "date": "2026-10-31",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Ecrã de login da app do armazém — segunda fase",
+   "assignee": "Ana Sousa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-291",
+   "date": "2026-10-31",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Nova versão do ERP: módulo de stock",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-292",
+   "date": "2026-10-31",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Separação de encomendas urgentes (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-82",
+   "date": "2026-11-01",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Imagens de produto otimizadas (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-83",
+   "date": "2026-11-01",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Moradas guardadas (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-84",
+   "date": "2026-11-01",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ordenação por popularidade (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-293",
+   "date": "2026-11-02",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Nova transportadora para as ilhas v2",
+   "assignee": "Diogo Ramos",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-85",
+   "date": "2026-11-02",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Filtros por preço — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-86",
+   "date": "2026-11-03",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Campanha de lançamento — segunda fase",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-294",
+   "date": "2026-11-04",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Plano de recuperação de desastres testado",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-87",
+   "date": "2026-11-04",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Banner de cookies — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-88",
+   "date": "2026-11-04",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Gestão de banners (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-89",
+   "date": "2026-11-04",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recolha na loja (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-90",
+   "date": "2026-11-04",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recomendações na página de produto (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-295",
+   "date": "2026-11-05",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Limpeza de imagens antigas do registo v2",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-91",
+   "date": "2026-11-05",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente para Lisboa e Porto",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-92",
+   "date": "2026-11-06",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Testes de carga da loja para a Black Friday",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-296",
+   "date": "2026-11-07",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Compactação de contexto nas conversas longas v2",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-93",
+   "date": "2026-11-07",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Mapa do site (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-297",
+   "date": "2026-11-08",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Firewall com regras revistas — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-298",
+   "date": "2026-11-08",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Importação de tabelas de preços",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-94",
+   "date": "2026-11-08",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Cupões no checkout — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-299",
+   "date": "2026-11-09",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Resumo automático de reclamações — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-95",
+   "date": "2026-11-09",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Mapa do site — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-300",
+   "date": "2026-11-10",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Webhooks para parceiros v2",
+   "assignee": "Diogo Ramos",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-96",
+   "date": "2026-11-10",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Imagens de produto otimizadas — segunda fase",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-301",
+   "date": "2026-11-11",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Encomendas a fornecedores automáticas para Lisboa e Porto",
+   "assignee": "Ana Sousa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-302",
+   "date": "2026-11-11",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Feedback dos utilizadores nas respostas — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-303",
+   "date": "2026-11-12",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Guia de transporte em PDF (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-97",
+   "date": "2026-11-12",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Migração dos clientes antigos",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-304",
+   "date": "2026-11-13",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Gestor de segredos (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-305",
+   "date": "2026-11-13",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Pipeline de deploy contínuo",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-306",
+   "date": "2026-11-14",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Agente de apoio ao cliente para Lisboa e Porto",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-98",
+   "date": "2026-11-14",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Banner de cookies v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-99",
+   "date": "2026-11-14",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente para Lisboa e Porto",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-307",
+   "date": "2026-11-15",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Reimpressão de etiquetas em lote",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-308",
+   "date": "2026-11-16",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Chaves de API por parceiro — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-309",
+   "date": "2026-11-16",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Firewall com regras revistas (correções)",
+   "assignee": "Eva Lopes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-310",
+   "date": "2026-11-16",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Reimpressão de etiquetas em lote — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-311",
+   "date": "2026-11-17",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Gestão de fornecedores",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-312",
+   "date": "2026-11-17",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Importação de tabelas de preços — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-313",
+   "date": "2026-11-17",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Painel de uso do assistente — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-314",
+   "date": "2026-11-18",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Campanhas segmentadas por e-mail — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-100",
+   "date": "2026-11-18",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Loja Online em produção",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-315",
+   "date": "2026-11-19",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Base vetorial para documentos internos v2",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-316",
+   "date": "2026-11-19",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Centros de custo por departamento (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-317",
+   "date": "2026-11-19",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Feedback dos utilizadores nas respostas (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "ACME-318",
+   "date": "2026-11-20",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Webhooks para parceiros para Lisboa e Porto",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "LOJA-101",
+   "date": "2026-11-20",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Imagens de produto otimizadas v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-319",
+   "date": "2026-11-21",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Webhooks para parceiros — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-320",
+   "date": "2026-11-22",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Sincronização de stock com o ERP (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-102",
+   "date": "2026-11-23",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Termos e condições — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-321",
+   "date": "2026-11-24",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Assistente e loja no cluster Kubernetes",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-103",
+   "date": "2026-11-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Comparação de produtos (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-104",
+   "date": "2026-11-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Faturas na área de cliente — segunda fase",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-105",
+   "date": "2026-11-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Mapa do site",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-106",
+   "date": "2026-11-24",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recuperação de palavra-passe (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-322",
+   "date": "2026-11-25",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Impressão em várias impressoras de etiquetas — melhorias",
+   "assignee": "Bruno Costa",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "LOJA-107",
+   "date": "2026-11-25",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Moradas guardadas v2",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-108",
+   "date": "2026-11-26",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Notificações de stock reposto (correções)",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-323",
+   "date": "2026-11-27",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Fotografia da entrega no momento da receção para Lisboa e Porto",
+   "assignee": "Ana Sousa",
+   "epic": ""
+  },
+  {
+   "key": "LOJA-109",
+   "date": "2026-11-27",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Embrulho de presente no checkout (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-324",
+   "date": "2026-11-28",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Exportação de vendas para a contabilidade (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-325",
+   "date": "2026-11-29",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Limpeza de imagens antigas do registo (correções)",
+   "assignee": "Bruno Costa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-326",
+   "date": "2026-11-30",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Base de dados atualizada para a nova versão (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-327",
+   "date": "2026-11-30",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Fecho de mês mais rápido — segunda fase",
+   "assignee": "Bruno Costa",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-110",
+   "date": "2026-11-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Analytics da loja v2",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-111",
+   "date": "2026-11-30",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Embrulho de presente no checkout — melhorias",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-328",
+   "date": "2026-12-01",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Assistente com acesso ao catálogo — segunda fase",
+   "assignee": "Eva Lopes",
+   "epic": ""
+  },
+  {
+   "key": "ACME-329",
+   "date": "2026-12-01",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Notificação de envio por SMS (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-330",
+   "date": "2026-12-01",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Recolhas agendadas no armazém do Porto — melhorias",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-331",
+   "date": "2026-12-01",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Servidores de teste desligados à noite para Lisboa e Porto",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "LOJA-112",
+   "date": "2026-12-02",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Recuperação de palavra-passe v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-113",
+   "date": "2026-12-03",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Cartões-oferta na loja",
+   "assignee": "Eva Lopes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-332",
+   "date": "2026-12-04",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de venda replicadas no ERP (correções)",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "ACME-333",
+   "date": "2026-12-04",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Proteção de dados pessoais nas conversas",
+   "assignee": "Eva Lopes",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-114",
+   "date": "2026-12-05",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Analytics da loja — segunda fase",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-334",
+   "date": "2026-12-06",
+   "project": "ACME",
+   "district": "lugar2",
+   "summary": "Testes de regressão de prompts — melhorias",
+   "assignee": "Ana Sousa",
+   "epic": "Assistente IA"
+  },
+  {
+   "key": "LOJA-115",
+   "date": "2026-12-06",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Ordenação por popularidade v2",
+   "assignee": "Carla Mendes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-335",
+   "date": "2026-12-07",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Custos de cloud por equipa (correções)",
+   "assignee": "Ana Sousa",
+   "epic": "Infraestrutura"
+  },
+  {
+   "key": "ACME-336",
+   "date": "2026-12-08",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Newsletter automática com produtos novos — melhorias",
+   "assignee": "Carla Mendes",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-337",
+   "date": "2026-12-08",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Ordens de compra replicadas no ERP para Lisboa e Porto",
+   "assignee": "Eva Lopes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-116",
+   "date": "2026-12-08",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Termos e condições (correções)",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-338",
+   "date": "2026-12-09",
+   "project": "ACME",
+   "district": "lugar3",
+   "summary": "Centros de custo por departamento v2",
+   "assignee": "Filipe Nunes",
+   "epic": "ERP 2026"
+  },
+  {
+   "key": "LOJA-117",
+   "date": "2026-12-09",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Painel de vendas da loja",
+   "assignee": "Filipe Nunes",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "LOJA-118",
+   "date": "2026-12-09",
+   "project": "LOJA",
+   "district": "lugar6",
+   "summary": "Página de contactos — melhorias",
+   "assignee": "Gonçalo Pinto",
+   "epic": "Lançamento"
+  },
+  {
+   "key": "ACME-339",
+   "date": "2026-12-10",
+   "project": "ACME",
+   "district": "lugar1",
+   "summary": "Estado da encomenda em tempo real v2",
+   "assignee": "Filipe Nunes",
+   "epic": "Logística 2026"
+  },
+  {
+   "key": "ACME-340",
+   "date": "2026-12-11",
+   "project": "ACME",
+   "district": "lugar5",
+   "summary": "Chaves de API por parceiro (correções)",
+   "assignee": "Diogo Ramos",
+   "epic": "Integrações com parceiros"
+  },
+  {
+   "key": "ACME-341",
+   "date": "2026-12-11",
+   "project": "ACME",
+   "district": "lugar4",
+   "summary": "Gestor de segredos v2",
+   "assignee": "Carla Mendes",
+   "epic": "Infraestrutura"
+  }
+ ]
+}
